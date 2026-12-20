@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sakai kitchen notes</title>
+<meta name="claude:search" content="A small recipe blog of high-protein air fryer chicken breast recipes, complete lunch meals and a protein dessert. Readers filter by category, search, and open any recipe card to see ingredients, step-by-step cooking instructions, temperatures and timings. Charcoal, chilli red and turmeric look with an illustrated air fryer basket, like a food blog or recipe index.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141210);--ink:light-dark(#1d1b19,#f3efe9);--mute:light-dark(#5f5a54,#b3aca3);--card:light-dark(#f6f3ef,#201d1a);--line:light-dark(#e6e0d8,#332f2a);--red:#e0442b;--gold:#f2b632;--band:#1d1b19}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--band);color:#f3efe9}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:48px}
+.hero h1{font-size:clamp(34px,5.4vw,52px)}
+.hero p{color:#cfc8bf;max-width:52ch;font-size:17px}
+.brand{font-weight:600;color:var(--gold);margin-bottom:14px}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:24px}
+.stats b{display:block;font:700 30px Sora,sans-serif;color:#fff}
+.stats span{font-size:14px;color:#b3aca3}
+.hero svg{width:100%;height:auto;max-height:360px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-block:32px;gap:16px}.hero svg{max-height:220px}}
+</style>
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <div class="brand">eatsakai · kitchen notes</div>
+   <h1>Air fryer chicken breast, done fourteen ways</h1>
+   <p>High-protein recipes we cook at home: marinate, air fry, eat. Every recipe has exact quantities, temperatures and timings.</p>
+   <div class="stats">
+    <div><b id="nAll">–</b><span>recipes</span></div>
+    <div><b>200°C</b><span>most cooks</span></div>
+    <div><b>~14 min</b><span>in the basket</span></div>
+   </div>
+  </div>
+  <svg viewBox="0 0 420 320" role="img" aria-label="Illustration of an air fryer basket full of grilled chicken pieces">
+   <g stroke="#cfc8bf" stroke-width="3" fill="none" stroke-linecap="round" opacity=".55">
+    <path d="M150 70c-12-16 12-26 0-44"/><path d="M210 62c-12-16 12-26 0-44"/><path d="M270 70c-12-16 12-26 0-44"/>
+   </g>
+   <rect x="58" y="96" width="304" height="176" rx="34" fill="#2c2926"/>
+   <rect x="74" y="110" width="272" height="148" rx="24" fill="#3a3632"/>
+   <g fill="#4a4540"><circle cx="110" cy="240" r="4"/><circle cx="140" cy="240" r="4"/><circle cx="170" cy="240" r="4"/><circle cx="200" cy="240" r="4"/><circle cx="230" cy="240" r="4"/><circle cx="260" cy="240" r="4"/><circle cx="290" cy="240" r="4"/><circle cx="320" cy="240" r="4"/></g>
+   <g>
+    <rect x="98" y="128" width="62" height="48" rx="14" fill="#e0442b"/><rect x="104" y="134" width="20" height="8" rx="4" fill="#9c2a17"/>
+    <rect x="170" y="122" width="66" height="50" rx="15" fill="#f2b632"/><rect x="180" y="150" width="26" height="8" rx="4" fill="#b9801a"/>
+    <rect x="246" y="130" width="62" height="46" rx="14" fill="#e0442b"/><rect x="268" y="138" width="22" height="8" rx="4" fill="#9c2a17"/>
+    <rect x="118" y="184" width="64" height="46" rx="14" fill="#f2b632"/><rect x="128" y="192" width="22" height="8" rx="4" fill="#b9801a"/>
+    <rect x="192" y="180" width="62" height="48" rx="14" fill="#e0442b"/><rect x="214" y="202" width="24" height="8" rx="4" fill="#9c2a17"/>
+    <rect x="264" y="184" width="56" height="44" rx="13" fill="#f2b632"/>
+    <circle cx="160" cy="176" r="7" fill="#5c9b4e"/><circle cx="252" cy="176" r="6" fill="#5c9b4e"/><circle cx="186" cy="230" r="5" fill="#5c9b4e"/>
+   </g>
+   <rect x="352" y="160" width="58" height="30" rx="15" fill="#2c2926"/>
+   <text x="210" y="300" text-anchor="middle" fill="#b3aca3" font-family="Inter,sans-serif" font-size="15">200°C · flip at 7 min</text>
+  </svg>
+ </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-block:12px}
+.chips{display:flex;gap:8px;overflow-x:auto;flex:1 1 auto}
+.chip{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+#q{flex:1 1 220px;min-height:44px;font-size:16px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+</style>
+<nav class="bar" aria-label="Recipe filters">
+ <div class="wrap">
+  <div class="chips" id="chips"></div>
+  <input id="q" type="search" placeholder="Search recipes or ingredients" aria-label="Search recipes">
+ </div>
+</nav>
+
+<style>
+main{padding-block:28px 56px}
+.sec h2{font-size:clamp(24px,3vw,32px);margin:28px 0 6px}
+.sec>p{color:var(--mute);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
+.card{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:16px;background:var(--card);border:1px solid var(--line);cursor:pointer;transition:transform .15s}
+.card:hover{transform:translateY(-2px)}
+.card:focus-visible{outline:3px solid var(--gold)}
+.card h3{font-size:19px}
+.card p{margin:0;color:var(--mute);font-size:14px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.meta span{font-size:13px;padding:3px 10px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
+.meta .pro{background:var(--red);color:#fff;border-color:var(--red)}
+.empty{color:var(--mute);padding:24px 0}
+</style>
+<main class="wrap" id="list" aria-live="polite"></main>
+
+<style>
+dialog{width:min(760px,100%);max-height:92vh;border:0;border-radius:20px;padding:0;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgb(0 0 0/.55)}
+.dh{position:sticky;top:0;background:var(--band);color:#f3efe9;padding:22px 22px 18px;display:flex;gap:12px;align-items:flex-start}
+.dh h2{font-size:clamp(24px,4vw,34px);flex:1}
+.dh .meta span{background:#2c2926;border-color:#3a3632;color:#f3efe9}
+.x{min-width:44px;min-height:44px;border-radius:22px;border:0;background:#2c2926;color:#fff;font-size:22px;cursor:pointer}
+.db{padding:20px 22px 26px}
+.db h3{font-size:18px;margin:18px 0 8px}
+.db ul,.db ol{margin:0;padding-inline-start:22px}
+.db li{margin:4px 0}
+.db ol li::marker{color:var(--red);font-weight:700}
+.tip{margin-top:18px;padding:12px 14px;border-radius:12px;background:var(--card);border-inline-start:4px solid var(--gold)}
+.acts{display:flex;gap:10px;margin-top:18px}
+.acts button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+</style>
+<dialog id="dlg" aria-labelledby="dt">
+ <div class="dh"><div style="flex:1"><h2 id="dt"></h2><div class="meta" id="dm"></div></div><button class="x" id="close" aria-label="Close recipe">×</button></div>
+ <div class="db" id="dbody"></div>
+</dialog>
+
+<style>
+footer{background:var(--band);color:#b3aca3;font-size:14px}
+footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer b{color:#f3efe9}
+</style>
+<footer><div class="wrap"><span><b>eatsakai</b> · kitchen notes</span><span>Protein figures are estimates. Chicken is done at 74°C inside.</span></div></footer>
+
+<script>
+{
+const cats=[
+ {id:'breast',name:'Chicken breast',blurb:'400g boneless breast in 1.5 inch cubes, serves 2 (about 90g protein in total).'},
+ {id:'meal',name:'Full meals',blurb:'Chicken, veg and carbs together: one plate, about 60g protein.'},
+ {id:'dessert',name:'Desserts',blurb:'Sweet, still high in protein.'}
+];
+const base='400g boneless chicken breast, cut into 1.5 inch cubes';
+const B=(o)=>Object.assign({cat:'breast',serves:'Serves 2',protein:'~90g protein',time:'15 min + marinating'},o);
+const R=[
+ B({id:'tandoori-tikka',name:'Tandoori chicken tikka',desc:'The classic. Smoky, tangy, a little charred at the edges.',temp:200,a:7,b:7,
+  ing:['4 tbsp thick curd','1½ tsp ginger-garlic paste','1½ tsp Kashmiri chilli','1 tsp garam masala','½ tsp turmeric','1 tbsp lemon juice','1 tsp salt','1 tsp oil'],
+  finish:'Sprinkle chaat masala and lemon on top. Serve with onion rings and mint chutney.'}),
+ B({id:'lemon-pepper-garlic',name:'Lemon pepper garlic chicken',desc:'Bright, peppery and light. Thirty minutes of marinating is enough.',temp:200,a:7,b:6,
+  ing:['1½ tbsp olive oil','Juice and zest of 1 lemon','1½ tsp crushed black pepper','5 garlic cloves, minced','1 tsp oregano','1 tsp salt'],
+  finish:'Add another squeeze of lemon and chopped coriander or parsley.'}),
+ B({id:'pepper-chicken-dry',name:'Pepper chicken dry',desc:'South Indian style, finished with curry leaves and onion.',temp:200,a:7,b:7,
+  ing:['2 tsp freshly crushed black pepper','1 tsp ginger-garlic paste','½ tsp turmeric','1 tsp coriander powder','1 tbsp lemon juice','1 tsp salt','1 tbsp oil','To finish: 1 tsp oil, a sprig of curry leaves, 1 sliced onion'],
+  finish:'Heat 1 tsp oil in a pan, add the curry leaves and onion, sauté for 2 min, then toss in the cooked chicken with an extra pinch of pepper.'}),
+ B({id:'hariyali',name:'Hariyali chicken',desc:'Green, herby and fresh, with mint, coriander and chilli.',temp:200,a:7,b:7,
+  ing:['½ cup coriander','¼ cup mint','2 green chillies','3 garlic cloves','1 inch ginger','4 tbsp curd','½ tsp garam masala','1 tbsp lemon juice','1 tsp salt','1 tsp oil'],
+  prep:'Blend the coriander, mint, chillies, garlic and ginger to a paste, then mix in the curd, garam masala, lemon, salt and oil.',
+  finish:'Add lemon and serve with a curd dip.'}),
+ B({id:'peri-peri',name:'Peri-peri chicken',desc:'Hot, garlicky and lemony.',temp:200,a:7,b:6,
+  ing:['2 tsp peri-peri masala','1 tsp Kashmiri chilli','3 garlic cloves, minced','1 tbsp lemon juice','1 tbsp oil','¾ tsp salt'],
+  finish:'Dust a pinch more peri-peri on top. Serve with hung curd mixed with peri-peri as a dip.'}),
+ B({id:'honey-garlic',name:'Honey garlic chicken',desc:'Sticky, sweet-salty and glazed. Cooked a little cooler so the honey doesn\u2019t burn.',temp:190,
+  ing:['2 tbsp soy sauce','1½ tbsp honey','5 garlic cloves, minced','1 tbsp oil','1 tsp vinegar','½ tsp chilli flakes','½ tsp black pepper','Sesame seeds and spring onion, to garnish'],
+  prep:'Whisk everything except the garnish. Set aside 2 tbsp of this marinade for glazing before the chicken goes in.',
+  cook:'Line the basket. Cook for 7 min, flip, brush with the set-aside marinade, then cook for 6 min more.',
+  finish:'Top with sesame seeds and spring onion.',
+  tip:'Party size: for 1.5 kg of chicken use 7 tbsp each of honey and soy, 18 garlic cloves, 4 tbsp oil, 4 tsp vinegar, 2 tsp each of chilli flakes and pepper, and 1 tsp salt. Reserve about 7 tbsp for glazing and cook in 3–4 batches.'}),
+ B({id:'shawarma',name:'Chicken shawarma',desc:'Warm spices and a garlic curd dip. Wrap it in a roti if you like.',temp:200,a:7,b:6,
+  ing:['3 tbsp curd','1 tbsp lemon juice','1 tbsp oil','4 garlic cloves, minced','1 tsp cumin powder','1 tsp paprika or Kashmiri chilli','½ tsp coriander powder','½ tsp cinnamon','¼ tsp turmeric','1 tsp salt','Garlic dip: hung curd, 1 grated garlic clove, lemon, salt'],
+  finish:'Serve with the garlic dip, sliced onion, cucumber and tomato.'}),
+ B({id:'chettinad',name:'Chettinad chicken (dry)',desc:'Freshly roasted, ground spices with plenty of heat.',temp:200,a:7,b:7,
+  ing:['1 tsp coriander seeds','1 tsp fennel seeds','1 tsp black pepper','4 dried red chillies','2 cloves','1 tsp ginger-garlic paste','½ tsp turmeric','1 tbsp lemon juice','1 tsp salt','1 tbsp oil','Curry leaves, to finish'],
+  prep:'Dry roast the coriander, fennel, pepper, chillies and cloves, grind them, then mix with the rest of the marinade.',
+  finish:'Toss with curry leaves sautéed in ½ tsp oil.'}),
+ B({id:'cajun',name:'Cajun chicken',desc:'Smoky paprika and herbs. Good with peppers in the same basket.',temp:200,a:6,b:6,
+  ing:['1½ tsp paprika','1 tsp garlic powder','1 tsp onion powder','½ tsp oregano','½ tsp thyme','½ tsp cayenne or chilli powder','½ tsp black pepper','1 tsp salt','1½ tbsp oil'],
+  finish:'Squeeze lemon over the top. Bell pepper strips can go in the basket for the last 6 min.'}),
+ B({id:'teriyaki',name:'Teriyaki chicken',desc:'Soy, ginger and honey, brushed with glaze halfway.',temp:190,
+  ing:['3 tbsp soy sauce','1 tbsp honey','1 tbsp vinegar','1 tsp grated ginger','3 garlic cloves, minced','1 tsp sesame oil','Sesame seeds and spring onion, to garnish'],
+  prep:'Mix the marinade and set aside 2 tbsp for glazing before the chicken goes in.',
+  cook:'Line the basket. Cook for 7 min, flip, brush with the set-aside marinade, then cook for 6 min more.',
+  finish:'Top with sesame seeds and spring onion.'}),
+ B({id:'souvlaki',name:'Greek souvlaki',desc:'Lemon, oregano and garlic on skewers, with tzatziki.',temp:200,
+  ing:['2 tbsp olive oil','Juice of 1 lemon','4 garlic cloves, minced','2 tsp dried oregano','½ tsp black pepper','1 tsp salt','1 onion and 1 capsicum, in chunks','Tzatziki: hung curd, grated cucumber (water squeezed out), garlic, mint, lemon'],
+  cook:'Thread the chicken onto skewers with the onion and capsicum. Cook for 7 min, turn, then cook for 7 min more.',
+  finish:'Serve with tzatziki.'}),
+ B({id:'afghani',name:'Afghani chicken',desc:'Creamy, mild and rich, with cardamom and kasuri methi.',temp:180,
+  ing:['4 tbsp hung curd','2 tbsp fresh cream','1 tbsp cashew paste','1 tsp ginger-garlic paste','2 green chillies, chopped','½ tsp white pepper','¼ tsp cardamom powder','1 tsp kasuri methi','1 tsp salt','A little butter, for brushing'],
+  cook:'Cook for 7 min, flip and brush with a little butter, then cook for 7 min more.',
+  finish:'Serve with onion rings and lemon.',
+  tip:'Leaner version: use hung curd in place of the cream.'}),
+ {id:'tandoori-lunch-bowl',cat:'meal',name:'Tandoori chicken lunch bowl',desc:'Tandoori breast and charred veg with jeera rice and mint raita.',serves:'Serves 1',protein:'~62g protein',time:'25 min + marinating',
+  ing:['220g chicken breast, 1.5 inch pieces','Marinade: 2 tbsp curd, 1 tsp ginger-garlic paste, 1 tsp Kashmiri chilli, ½ tsp garam masala, 1 tbsp lemon juice, ½ tsp salt, 1 tsp oil','1 cup broccoli florets','1 medium carrot, thin sticks','1 medium onion, thick petals','1 tsp oil, ¼ tsp salt and ½ tsp chaat masala for the veg','150g cooked basmati rice','½ tsp cumin seeds','Raita: 150g hung curd, ½ cup grated cucumber, 1 tbsp chopped mint, ¼ tsp roasted cumin powder, a pinch of salt'],
+  steps:['Marinate the chicken for 30–60 min.','Toss the broccoli, carrot and onion with the oil, salt and chaat masala.','Mix the raita ingredients and chill.','Preheat the air fryer to 200°C. Add the chicken on one side and the carrots and onion on the other. Air fry for 6 min.','Flip the chicken, shake the veg and add the broccoli. Air fry for 9 min more, until the chicken is cooked through (74°C inside) and the veg is charred at the edges.','While it cooks, heat a few drops of oil in a pan, add the cumin seeds until they sizzle, then toss in the rice for 2 min.','Put the rice in a bowl, top with the chicken and veg, add the raita on the side, and squeeze lemon over everything.'],
+  tip:'About 62g protein, 55g carbs, 15g fat, 7g fibre and 560 kcal. Use brown rice for more fibre, or cut the rice to 100g on rest days.'},
+ {id:'one-basket-chicken-veg',cat:'meal',name:'One-basket chicken and veg',desc:'Chicken, broccoli, carrots and beans all in one basket, added in stages.',serves:'Serves 1',protein:'~62g protein',time:'16 min + marinating',
+  ing:['250g chicken breast, 1.5 inch pieces, marinated in any marinade above','1 cup broccoli florets','1 medium carrot, pencil-thick sticks','1 cup beans, 2 inch pieces','1 tsp oil, salt, pepper and ½ tsp garlic powder (or 2 minced cloves) for the veg','Lemon, to finish'],
+  steps:['Toss the veg in the oil and seasoning.','Preheat to 200°C. At 0 min, put in the chicken on one side and the carrots on the other.','At 6 min, flip the chicken, shake the carrots and add the beans.','At 10 min, add the broccoli and shake everything gently.','At 16 min, everything is done. Squeeze lemon over the top.'],
+  tip:'Small basket? Cook the chicken first (14 min), then all the veg: carrots first, beans at 3 min, broccoli at 5 min, 10 min total. Add 150g hung curd raita or 2 boiled eggs to reach about 70g protein.'},
+ {id:'chicken-veg-egg-rice',cat:'meal',name:'Chicken, veg and garlic-egg rice',desc:'A balanced plate: protein, fibre, carbs and fat, with the rice crisped in the air fryer.',serves:'Serves 1',protein:'~65g protein',time:'25 min + marinating',
+  ing:['220g chicken breast, marinated in lemon, pepper, garlic, a little oil and salt','150g cooked brown or basmati rice (about 50g raw), cold or from the day before','1 egg, beaten','1 cup broccoli, 1 cup beans, 1 medium carrot','1 tbsp oil in total, split between the veg and the rice','2 garlic cloves, minced, 1 tsp soy sauce and spring onion, for the rice','Optional: 100g hung curd dip'],
+  steps:['Cook the rice separately in a pressure cooker or rice cooker, or use leftover rice.','Preheat to 200°C. At 0 min, add the chicken and carrot sticks.','At 6 min, flip the chicken and add the beans.','At 10 min, add the broccoli.','At 16 min, take everything out and keep it covered.','In a small oven-safe tin, mix the cold rice with 1 tsp oil, the garlic and the soy sauce. Pour the egg over it and air fry at 180°C for 6–8 min, stirring halfway. Top with spring onion.'],
+  tip:'With the curd dip: about 65g protein, 60g carbs, 10–12g fibre, 20g fat and 620 kcal. Use 100g rice on rest days and 200g on heavy training days.'},
+ {id:'tiramisu-overnight-oats',cat:'dessert',name:'High-protein tiramisu overnight oats',desc:'Coffee-cocoa oats under a vanilla whey yogurt layer. Make it the night before.',serves:'Serves 3',protein:'~32g protein each',time:'10 min + 3 hours to set',
+  ing:['Oats: 80g rolled oats, 15g unsweetened cocoa powder, 40g chia seeds, a pinch of salt','1–1½ tbsp instant coffee mixed with 50ml water','250ml toned or skimmed milk','1 tbsp honey','1 tsp vanilla extract','Topping: 375g Greek yogurt or hung curd, 30g vanilla whey, ½ tbsp honey, ¼ tsp vanilla extract','Extra cocoa powder, to dust'],
+  steps:['Mix the oats, cocoa, chia and salt in a bowl.','Stir in the coffee, milk, honey and vanilla. Mix very well, cover and refrigerate.','In another bowl, whisk the yogurt, whey, honey and vanilla until smooth. Cover and refrigerate.','Leave both for at least 3 hours, or overnight.','Spread the yogurt layer over the oats and dust with cocoa.'],
+  tip:'About 430 kcal, 32g protein, 55g carbs, 10g fat and 9g fibre per serving. Split it into 2 servings for a meal-sized portion (about 48g protein each). Keeps 3 days in the fridge. Adapted from a recipe shared in a YouTube Short, with less coffee and honey than the original.'}
+];
+const steps=r=>r.steps||[
+ 'Cut '+base.split(', ')[0].replace('400g ','400g of ')+' into 1.5 inch cubes and pat them dry with kitchen paper.',
+ r.prep||'Mix the marinade in a bowl.',
+ 'Add the chicken, coat it well, cover and refrigerate for 30–60 min, or overnight for the best flavour.',
+ 'Preheat the air fryer to '+r.temp+'°C for 3 min.',
+ 'Shake off the excess marinade and lay the pieces in a single layer. Spray lightly with oil.',
+ r.cook||('Cook for '+r.a+' min, flip, then cook for '+r.b+' min more.'),
+ 'Check one piece: it should be white all the way through (74°C inside). Rest for 2 min.',
+ r.finish];
+const ingr=r=>r.cat==='breast'?[base,...r.ing]:r.ing;
+const time=r=>r.cat==='breast'?(r.temp+'°C · '+(r.a?(r.a+r.b)+' min':'13–14 min')):r.time;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let cat='all',q='';
+const chips=document.getElementById('chips'),list=document.getElementById('list'),dlg=document.getElementById('dlg');
+document.getElementById('nAll').textContent=R.length;
+const drawChips=()=>{chips.innerHTML=[{id:'all',name:'All'},...cats].map(c=>`<button class="chip" data-c="${c.id}" aria-pressed="${c.id===cat}">${c.name} (${c.id==='all'?R.length:R.filter(r=>r.cat===c.id).length})</button>`).join('')};
+const match=r=>!q||(r.name+' '+r.desc+' '+ingr(r).join(' ')).toLowerCase().includes(q);
+const card=r=>`<button class="card" data-id="${r.id}"><h3>${esc(r.name)}</h3><p>${esc(r.desc)}</p><div class="meta"><span class="pro">${esc(r.protein)}</span><span>${esc(time(r))}</span><span>${esc(r.serves)}</span></div></button>`;
+const draw=()=>{
+ const html=cats.filter(c=>cat==='all'||c.id===cat).map(c=>{const rs=R.filter(r=>r.cat===c.id&&match(r));return rs.length?`<section class="sec"><h2>${c.name}</h2><p>${c.blurb}</p><div class="grid">${rs.map(card).join('')}</div></section>`:''}).join('');
+ list.innerHTML=html||'<p class="empty">No recipes match that search.</p>';
+};
+const open=id=>{
+ const r=R.find(x=>x.id===id);if(!r)return;
+ document.getElementById('dt').textContent=r.name;
+ document.getElementById('dm').innerHTML=`<span>${esc(r.protein)}</span><span>${esc(time(r))}</span><span>${esc(r.serves)}</span>`;
+ document.getElementById('dbody').innerHTML=`<p>${esc(r.desc)}</p><h3>Ingredients</h3><ul>${ingr(r).map(i=>`<li>${esc(i)}</li>`).join('')}</ul><h3>Method</h3><ol>${steps(r).map(s=>`<li>${esc(s)}</li>`).join('')}</ol>${r.tip?`<div class="tip">${esc(r.tip)}</div>`:''}<div class="acts"><button id="copy">Copy recipe</button></div>`;
+ document.getElementById('copy').onclick=async e=>{const t=r.name+'\n\nIngredients\n'+ingr(r).map(i=>'- '+i).join('\n')+'\n\nMethod\n'+steps(r).map((s,i)=>(i+1)+'. '+s).join('\n')+(r.tip?'\n\n'+r.tip:'');try{await navigator.clipboard.writeText(t);e.target.textContent='Copied'}catch{e.target.textContent='Copy not allowed here'}};
+ if(!dlg.open)dlg.showModal();
+ if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);
+};
+const close=()=>{dlg.close()};
+dlg.addEventListener('close',()=>{if(location.hash)history.replaceState(null,'',location.pathname+location.search)});
+document.getElementById('close').onclick=close;
+dlg.addEventListener('click',e=>{if(e.target===dlg)close()});
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;drawChips();draw()});
+document.getElementById('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();draw()});
+list.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)open(c.dataset.id)});
+const route=()=>{const id=location.hash.slice(1);if(id&&R.some(r=>r.id===id))open(id)};
+addEventListener('hashchange',route);
+addEventListener('claude:export',e=>e.detail.setRows('#list',R.map(r=>({Recipe:r.name,Category:cats.find(c=>c.id===r.cat).name,Protein:r.protein,Time:time(r),Ingredients:ingr(r).join('; '),Method:steps(r).join(' '),Notes:r.tip||''}))));
+drawChips();draw();route();
+}
+</script>
+</body>
+</html>
